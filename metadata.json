@@ -1,0 +1,6 @@
+{
+  "name": "Reel Engine",
+  "description": "Script-to-YouTube production studio with Gemini scene analysis, Vignette color grading and motion, voiceover studio, and server-side FFmpeg MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
